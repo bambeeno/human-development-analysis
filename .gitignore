@@ -1,4 +1,6 @@
 data/
-output/
+output/*
+!output/hdi_infographic.png
+!output/hdi_analisis_completo.xlsx
 __pycache__/
 *.pyc
